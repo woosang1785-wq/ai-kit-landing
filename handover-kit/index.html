@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퇴사·휴직·발령 전 AI 업무 인수인계 키트 — 업무 목록, 반복 업무 달력, 진행 건 현황판, 업무 카드, 빈칸 검사, 받는 사람 첫 2주</title>
+<meta name="description" content="연말 발령·이동·퇴사·휴직을 앞둔 직장인을 위한 인수인계 셀프 정리 키트. 프롬프트 25선과 양식, 보드. 회사 규정이 먼저이며 법·보안 판단은 하지 않습니다.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;color:#1c2528;line-height:1.7;background:#fff}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.hero{background:linear-gradient(150deg,#12303f,#1f6f78);color:#fff;padding:72px 0 64px}
+.kicker{color:#b8f0e0;font-weight:700;letter-spacing:1px}
+h1{font-size:40px;line-height:1.3;margin:14px 0 18px}
+h1 em{font-style:normal;color:#ffd76a}
+.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;margin-top:26px;background:#c05f1c;color:#fff;font-weight:800;padding:15px 30px;border-radius:10px;text-decoration:none;font-size:18px}
+section{padding:56px 0;border-bottom:1px solid #e6efee}
+h2{font-size:28px;margin-bottom:18px;color:#12303f}
+.pain li{list-style:none;padding:10px 14px;margin:8px 0;background:#eef7f5;border-radius:8px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+th,td{border:1px solid #d5e2e0;padding:10px;text-align:left;vertical-align:top}
+th{background:#12303f;color:#fff}
+.steps{counter-reset:s}
+.steps div{position:relative;padding:14px 14px 14px 58px;margin:10px 0;background:#eef7f5;border-radius:10px}
+.steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:#1f6f78;color:#fff;font-weight:800;text-align:center;line-height:30px}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.card{border:2px solid #d5e2e0;border-radius:12px;padding:22px}
+.card.main{border-color:#c05f1c}
+.card h3{font-size:20px}.card .won{font-size:30px;font-weight:800;color:#12303f;margin:8px 0}
+.card ul{padding-left:18px;font-size:15px}
+.badge{display:inline-block;background:#c05f1c;color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;margin-left:6px}
+.note{background:#eef7f5;border-left:5px solid #c05f1c;padding:16px 18px;border-radius:6px;font-size:15px}
+.faq dt{font-weight:800;margin-top:16px}.faq dd{margin:4px 0 0 0}
+footer{background:#1f2a36;color:#c4d0d8;font-size:13px;padding:30px 0;line-height:1.9}
+footer a{color:#e8eef2}
+@media(max-width:600px){h1{font-size:30px}}
+</style>
+<style>body{word-break:keep-all;overflow-wrap:break-word}</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="kicker">연말 발령·부서 이동·퇴사·휴직을 앞둔 직장인</div>
+  <h1>인수인계서,<br><em>빈 화면부터 열지 마세요</em></h1>
+  <p>AI를 문서를 대신 지어내는 도구가 아니라 질문을 던지고 빈칸을 찾아 주는 정리 담당으로 씁니다. 업무 목록 → 반복 업무 달력·진행 건 현황판 → 업무 카드·절차서 → 인수인계서 → 빈칸 검사·확인서 → 받는 사람의 첫 2주.<br>회사의 AI 사용·보안 규정이 언제나 먼저입니다.</p>
+  <a class="btn" href="#price">키트 구성 보기</a>
+</div></header>
+
+<section><div class="wrap">
+  <h2>혹시 이런 상태인가요?</h2>
+  <ul class="pain">
+    <li>인수인계서를 열었는데 업무 이름만 나열하고 멈췄다</li>
+    <li>월말·분기·연 1회 업무를 빠뜨릴까 걱정된다</li>
+    <li>회사 자료를 AI에 어디까지 넣어도 되는지 애매하다</li>
+    <li>갑자기 일을 넘겨받았는데 무엇을 물어야 할지 모르겠다</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>정리 순서</h2>
+  <div class="steps">
+    <div><b>시작</b> — 회사명 없는 인수인계 프로필, 질문 8개로 업무 목록, 기준일 역산 일정, 팀장·인사·보안 담당 확인 질문.</div>
+    <div><b>업무 지도</b> — 반복 업무 달력, 진행 중 건 현황판, 끊기면 안 되는 업무 우선순위.</div>
+    <div><b>문서</b> — 업무 카드, 절차서, 관계자, 파일·권한 목록(비밀번호 미기재), 암묵지 인터뷰, 인수인계서 합치기.</div>
+    <div><b>넘기고 받기</b> — 인계 미팅, 빈칸 검사, 담당 변경 안내, 반납 체크, 확인서, 받는 사람의 질문·첫 2주 계획.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>이 키트가 하는 일 / 하지 않는 일</h2>
+  <table>
+    <tr><th>하는 일</th><th>하지 않는 일</th></tr>
+    <tr><td>업무를 꺼내고 표로 정리하는 프롬프트 25선</td><td>평가·승진·퇴사 처리 결과 약속</td></tr>
+    <tr><td>빈칸·불일치 찾기, 확인할 질문 만들기</td><td>회사 자료를 AI에 넣어도 되는지 판정</td></tr>
+    <tr><td>안내 메일·확인서 초안</td><td>퇴직·휴직·연차·영업비밀의 법 판단</td></tr>
+    <tr><td>바꿔 쓰기 안전 규칙</td><td>회사 인수인계 규정·양식 대신하기</td></tr>
+  </table>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <h2>구성과 가격</h2>
+  <div class="price">
+    <div class="card"><h3>BASIC</h3><div class="won">12,000원</div>
+      <ul><li>전자책 PDF 14쪽</li><li>인수인계 진행 체크리스트</li><li>복붙 프롬프트 25선(txt)</li></ul></div>
+    <div class="card main"><h3>PLUS<span class="badge">주력</span></h3><div class="won">19,000원</div>
+      <ul><li>BASIC 전체</li><li>보드 CSV 3종(업무목록·진행건·파일권한)</li><li>인수인계서 양식 · 미팅 메모·확인서</li><li>받는 사람 첫 2주 모음</li></ul></div>
+    <div class="card"><h3>PREMIUM</h3><div class="won">29,000원</div>
+      <ul><li>PLUS 전체</li><li>상황별 프롬프트 10선(3일 남음, 인수자 없음, 나눠 넘기기, 신규 입사자, 이동 후 문의, 거래처, 엑셀 반복 작업, 프로젝트 중간, 전임자 문서 없음, 돌아보기)</li><li>자주 하는 실수 사전(10가지)</li></ul></div>
+  </div>
+  <a class="btn" href="mailto:woosang1785@gmail.com?subject=구매문의" data-pay="결제링크 발급 후 교체">구매하기</a>
+</div></section>
+
+<section><div class="wrap">
+  <div class="note">
+    <b>꼭 알아 두세요</b><br>
+    · 회사의 AI 사용·보안·인수인계 규정이 먼저입니다. 외부 AI가 금지면 빈 양식과 질문 순서만 쓰세요.<br>
+    · 실명·회사명·고객정보·내부 수치·계정·비밀번호는 AI에 넣지 않는 방식입니다. AI와 개인정보는 개인정보보호위원회 이용자 가이드(2026년 5월)를 확인하세요.<br>
+    · 퇴사·휴직 절차는 회사 인사 담당과 고용노동부 상담 1350에서 확인하세요.<br>
+    · 어떤 기관·AI 서비스 회사와도 관련이 없습니다. 본문 예시는 모두 가상입니다.
+  </div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <dl>
+    <dt>남은 기간이 며칠뿐인데 쓸 수 있나요?</dt><dd>진행 중 건 → 우선순위 → 파일·권한 → 안내 메일 순서의 짧은 길을 안내합니다. 못 넘긴 일은 확인서에 그대로 적습니다.</dd>
+    <dt>회사에서 외부 AI를 못 써요.</dt><dd>체크리스트·양식·질문 순서만 쓰고 내용은 회사 PC에서 직접 채우세요. 구매 전에 이 점을 고려해 주세요.</dd>
+    <dt>넘겨받는 사람도 쓸 수 있나요?</dt><dd>네. 질문 만들기, 첫 2주 계획, 전임자 문의, 누락 보고 프롬프트가 있습니다.</dd>
+    <dt>파일은 어떻게 받나요?</dt><dd>결제 후 등급별 zip 파일을 받습니다. 개인 사용 목적이며 재판매·무단 배포는 금지됩니다.</dd>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <p>퇴사·휴직·발령 전 AI 업무 인수인계 키트 · 디지털 콘텐츠(전자책·템플릿)</p>
+  <p>상호: 아베크뉴 · 대표: 박우상 · 사업자등록번호: 535-12-02356 · 통신판매업신고: 제2023-충남당진-0247호<br>
+  주소: 충청남도 당진시 송악읍 중흥1길 50, 103동 1903호 · 고객문의: <a href="mailto:woosang1785@gmail.com">woosang1785@gmail.com</a></p>
+  <p>디지털 콘텐츠 특성상 파일 열람(다운로드) 후에는 청약철회가 제한될 수 있으며, 그 전에는 관련 법령에 따라 환불됩니다.</p>
+</div></footer>
+</body>
+</html>
