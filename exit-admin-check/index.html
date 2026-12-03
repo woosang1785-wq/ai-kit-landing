@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>퇴사 직후 AI 행정 정리 체크 키트 — 받을 돈 정리, 실업급여 질문, 건강보험·연금 확인</title>
+<meta name="description" content="퇴사 직후 행정을 표와 질문으로 정리하는 셀프 키트. 프롬프트 25선과 양식, 보드. 수급·환급을 약속하지 않으며 공식 창구 확인이 전제입니다.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;color:#1c2528;line-height:1.7;background:#fff}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.hero{background:linear-gradient(150deg,#12303f,#1f6f78);color:#fff;padding:72px 0 64px}
+.kicker{color:#b8f0e0;font-weight:700;letter-spacing:1px}
+h1{font-size:40px;line-height:1.3;margin:14px 0 18px}
+h1 em{font-style:normal;color:#ffd76a}
+.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;margin-top:26px;background:#c05f1c;color:#fff;font-weight:800;padding:15px 30px;border-radius:10px;text-decoration:none;font-size:18px}
+section{padding:56px 0;border-bottom:1px solid #e6efee}
+h2{font-size:28px;margin-bottom:18px;color:#12303f}
+.pain li{list-style:none;padding:10px 14px;margin:8px 0;background:#eef7f5;border-radius:8px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+th,td{border:1px solid #d5e2e0;padding:10px;text-align:left;vertical-align:top}
+th{background:#12303f;color:#fff}
+.steps{counter-reset:s}
+.steps div{position:relative;padding:14px 14px 14px 58px;margin:10px 0;background:#eef7f5;border-radius:10px}
+.steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:#1f6f78;color:#fff;font-weight:800;text-align:center;line-height:30px}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.card{border:2px solid #d5e2e0;border-radius:12px;padding:22px}
+.card.main{border-color:#c05f1c}
+.card h3{font-size:20px}.card .won{font-size:30px;font-weight:800;color:#12303f;margin:8px 0}
+.card ul{padding-left:18px;font-size:15px}
+.badge{display:inline-block;background:#c05f1c;color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;margin-left:6px}
+.note{background:#eef7f5;border-left:5px solid #c05f1c;padding:16px 18px;border-radius:6px;font-size:15px}
+.faq dt{font-weight:800;margin-top:16px}.faq dd{margin:4px 0 0 0}
+footer{background:#1f2a36;color:#c4d0d8;font-size:13px;padding:30px 0;line-height:1.9}
+footer a{color:#e8eef2}
+@media(max-width:600px){h1{font-size:30px}}
+</style>
+<style>body{word-break:keep-all;overflow-wrap:break-word}</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="kicker">퇴사를 앞두었거나 막 퇴사한 직장인</div>
+  <h1>퇴사하고 막막할 때,<br><em>행정부터 한 장에</em></h1>
+  <p>AI를 판단하는 도구가 아니라 표와 질문을 정리하는 비서로 씁니다. 내 상황 정리 → 받을 돈 목록 → 실업급여 질문 준비 → 건강보험·연금 확인 → 다음 계획.</p>
+  <a class="btn" href="#price">키트 구성 보기</a>
+</div></header>
+
+<section><div class="wrap">
+  <h2>혹시 이런 상태인가요?</h2>
+  <ul class="pain">
+    <li>퇴사 후 무엇부터 해야 할지 순서를 모르겠다</li>
+    <li>마지막 월급·퇴직금 안내가 불분명해서 무엇을 물어야 할지 모르겠다</li>
+    <li>실업급여를 알아보고 싶은데 어디서부터 시작할지 막막하다</li>
+    <li>건강보험·국민연금이 어떻게 바뀌는지 걱정된다</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>정리 순서</h2>
+  <div class="steps">
+    <div><b>퇴사 전후</b> — 이름 없는 상황 프로필, 요청할 서류 목록, 회사에 물을 질문, 공식 기한 달력, 개인정보 점검.</div>
+    <div><b>돈 정리</b> — 받을 돈 목록, 퇴직금·퇴직연금 구분 질문, 급여명세서 정리, 세금 서류, 지출 점검표.</div>
+    <div><b>실업급여 준비</b> — 고용센터에 물을 질문, 서류 점검, 신청 전 준비물, 구직 활동 기록표, 수급 중 주의 질문.</div>
+    <div><b>4대보험과 마무리</b> — 건강보험·연금 질문, 안내문 읽기, 통화 기록, 가족 대화, 경력 정리, 돌아보기.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>이 키트가 하는 일 / 하지 않는 일</h2>
+  <table>
+    <tr><th>하는 일</th><th>하지 않는 일</th></tr>
+    <tr><td>행정 흐름을 표·질문으로 정리하는 프롬프트 25선</td><td>실업급여 수급 가능 여부·금액 판단</td></tr>
+    <tr><td>회사·고용센터·공단에 물을 질문, 서류 체크표</td><td>퇴직금·세금 계산, 법률 자문</td></tr>
+    <tr><td>기한 달력, 구직 활동·통화 기록표</td><td>체불·부당해고 판단, 노무 대행</td></tr>
+    <tr><td>실명·서류 사진을 넣지 않는 안전 규칙</td><td>심리 진단, 금융상품 추천</td></tr>
+  </table>
+</div></section>
+
+<section><div class="wrap">
+  <h2>먼저 확인할 공식 창구 (무료)</h2>
+  <table>
+    <tr><th>무엇</th><th>어디서</th></tr>
+    <tr><td>구직급여·고용보험·직업훈련</td><td>고용24 work24.go.kr, 관할 고용센터</td></tr>
+    <tr><td>건강보험 자격·보험료</td><td>국민건강보험공단 nhis.or.kr</td></tr>
+    <tr><td>국민연금 가입·납부</td><td>국민연금공단 nps.or.kr</td></tr>
+    <tr><td>소득·세금 서류</td><td>국세청 홈택스 hometax.go.kr</td></tr>
+  </table>
+  <p style="font-size:13px;color:#666;margin-top:8px">2026-12-04 확인 시도. 제도·기한·금액은 바뀔 수 있어 키트에는 숫자를 싣지 않았습니다. 반드시 기관 안내를 직접 확인하세요.</p>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <h2>구성과 가격</h2>
+  <div class="price">
+    <div class="card"><h3>BASIC</h3><div class="won">12,000원</div>
+      <ul><li>전자책 PDF 18쪽</li><li>퇴사 행정 진행 체크리스트</li><li>복붙 프롬프트 25선(txt)</li></ul></div>
+    <div class="card main"><h3>PLUS<span class="badge">주력</span></h3><div class="won">19,000원</div>
+      <ul><li>BASIC 전체</li><li>보드 CSV 3종(할일달력·받을돈·기관문의)</li><li>퇴사 서류 요청표 · 기관 문의 기록지</li><li>구직 활동 기록표</li></ul></div>
+    <div class="card"><h3>PREMIUM</h3><div class="won">29,000원</div>
+      <ul><li>PLUS 전체</li><li>상황별 프롬프트 10선(퇴사일 급확정, 퇴직금 안내 부재, 모르는 급여 항목, 실업급여 문의 등)</li><li>자주 하는 실수 사전(10가지)</li></ul></div>
+  </div>
+  <a class="btn" href="mailto:woosang1785@gmail.com?subject=구매문의" data-pay="결제링크 발급 후 교체">구매하기</a>
+</div></section>
+
+<section><div class="wrap">
+  <div class="note">
+    <b>꼭 알아 두세요</b><br>
+    · 수급 조건·기한·금액은 고용24·고용센터·각 공단에서 확인하세요. 키트에는 제도별 숫자가 없습니다.<br>
+    · 실명·주민번호·계좌·서류 사진은 AI에 넣지 않는 방식입니다.<br>
+    · 수급이나 환급을 약속하지 않으며 고용노동부·국민건강보험공단·국민연금공단 등 어떤 기관, 회사, AI 서비스 회사와도 관련이 없습니다. 본문 예시는 모두 가상입니다.
+  </div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <dl>
+    <dt>실업급여를 받을 수 있는지 알려 주나요?</dt><dd>아니요. 판단은 고용센터가 합니다. 키트는 물을 질문과 서류 정리를 돕습니다.</dd>
+    <dt>퇴직금을 계산해 주나요?</dt><dd>계산하지 않습니다. 회사 산정 내역을 서면으로 요청하는 질문을 만듭니다.</dd>
+    <dt>AI를 처음 써요.</dt><dd>프롬프트를 복사해 붙여넣는 방식입니다. 서비스별 이용 조건은 직접 확인하세요.</dd>
+    <dt>파일은 어떻게 받나요?</dt><dd>결제 후 등급별 zip 파일을 받습니다. 개인 사용 목적이며 재판매·무단 배포는 금지됩니다.</dd>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <p>퇴사 직후 AI 행정 정리 체크 키트 · 디지털 콘텐츠(전자책·템플릿)</p>
+  <p>상호: 아베크뉴 · 대표: 박우상 · 사업자등록번호: 535-12-02356 · 통신판매업신고: 제2023-충남당진-0247호<br>
+  주소: 충청남도 당진시 송악읍 중흥1길 50, 103동 1903호 · 고객문의: <a href="mailto:woosang1785@gmail.com">woosang1785@gmail.com</a></p>
+  <p>디지털 콘텐츠 특성상 파일 열람(다운로드) 후에는 청약철회가 제한될 수 있으며, 그 전에는 관련 법령에 따라 환불됩니다.</p>
+</div></footer>
+</body>
+</html>
