@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>회의록·주간보고 AI 자동화 키트 — 프롬프트 25선과 액션아이템·주간보고 자동 시트</title>
+<meta name="description" content="회의 메모를 회의록·액션아이템 표로, 금요일 주간보고와 월간 롤업까지 이어 주는 프롬프트 25선과 자동 시트. 메모에 없는 내용은 만들지 않는 규칙을 넣었습니다.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Pretendard','Malgun Gothic',sans-serif;color:#1c2528;line-height:1.7;background:#fff}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.hero{background:linear-gradient(150deg,#14213d,#1f4e79);color:#fff;padding:72px 0 64px}
+.kicker{color:#cfe3ff;font-weight:700;letter-spacing:1px}
+h1{font-size:40px;line-height:1.3;margin:14px 0 18px}
+h1 em{font-style:normal;color:#ffd76a}
+.hero p{font-size:18px;opacity:.92}
+.btn{display:inline-block;margin-top:26px;background:#c05f1c;color:#fff;font-weight:800;padding:15px 30px;border-radius:10px;text-decoration:none;font-size:18px}
+section{padding:56px 0;border-bottom:1px solid #e3eaf4}
+h2{font-size:28px;margin-bottom:18px;color:#14213d}
+.pain li{list-style:none;padding:10px 14px;margin:8px 0;background:#eef3fa;border-radius:8px}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+th,td{border:1px solid #d3dcea;padding:10px;text-align:left;vertical-align:top}
+th{background:#14213d;color:#fff}
+.steps{counter-reset:s}
+.steps div{position:relative;padding:14px 14px 14px 58px;margin:10px 0;background:#eef3fa;border-radius:10px}
+.steps div:before{counter-increment:s;content:counter(s);position:absolute;left:16px;top:14px;width:30px;height:30px;border-radius:50%;background:#1f4e79;color:#fff;font-weight:800;text-align:center;line-height:30px}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.card{border:2px solid #d3dcea;border-radius:12px;padding:22px}
+.card.main{border-color:#c05f1c}
+.card h3{font-size:20px}.card .won{font-size:30px;font-weight:800;color:#14213d;margin:8px 0}
+.card ul{padding-left:18px;font-size:15px}
+.badge{display:inline-block;background:#c05f1c;color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;margin-left:6px}
+.note{background:#eef3fa;border-left:5px solid #c05f1c;padding:16px 18px;border-radius:6px;font-size:15px}
+.faq dt{font-weight:800;margin-top:16px}.faq dd{margin:4px 0 0 0}
+footer{background:#1f2a36;color:#c4d0d8;font-size:13px;padding:30px 0;line-height:1.9}
+footer a{color:#e8eef2}
+@media(max-width:600px){h1{font-size:30px}}
+</style>
+<style>body{word-break:keep-all;overflow-wrap:break-word}</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="kicker">회의가 잦은 직장인·팀장·1인 사업자</div>
+  <h1>회의는 한 시간, 정리는 또 한 시간?<br><em>붙여넣기 한 번으로 회의록부터</em></h1>
+  <p>메모를 붙여넣으면 결정 사항과 액션아이템이 표로 나오고, 시트에 쌓인 기록이 금요일 주간보고와 월간 롤업으로 이어집니다.</p>
+  <a class="btn" href="#price">키트 구성 보기</a>
+</div></header>
+
+<section><div class="wrap">
+  <h2>혹시 이런 상태인가요?</h2>
+  <ul class="pain">
+    <li>회의가 끝나면 회의록 정리에 또 시간을 쓴다</li>
+    <li>금요일마다 이번 주에 한 일을 기억에서 다시 짜낸다</li>
+    <li>액션아이템이 누구 몫인지 흐려져 같은 회의를 반복한다</li>
+    <li>AI에 맡겼더니 아무도 하지 않은 말이 회의록에 적혀 있었다</li>
+  </ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>정리 흐름</h2>
+  <div class="steps">
+    <div><b>시작</b> — 업무 프로필, 넣지 말 것 점검, 회의 전 안건표, 메모 받아 적기 틀, 녹취 텍스트 다듬기.</div>
+    <div><b>회의록 7종</b> — 정기 회의, 고객 미팅, 브레인스토밍, 1:1, 문제 회고, 킥오프, 결정 사항만 추출.</div>
+    <div><b>회의 다음</b> — 시트에 바로 붙는 액션아이템 표, 영문 요약, 참석자 공유 메일·메신저.</div>
+    <div><b>주간보고 7종</b> — 팀원용, 팀장 종합, 경영진 1페이지, 월간 롤업, 진행률 변경, 이슈 보고, 다음 주 계획.</div>
+    <div><b>팀 정착</b> — 팀 규칙 1장, 우리 회사 양식 맞춤 프롬프트, 한 달 돌아보기.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>이 키트가 하는 일 / 하지 않는 일</h2>
+  <table>
+    <tr><th>하는 일</th><th>하지 않는 일</th></tr>
+    <tr><td>메모·녹취 텍스트를 회의록·액션아이템 표로 정리하는 프롬프트 25선</td><td>회의에 없던 내용·수치 만들기</td></tr>
+    <tr><td>주간보고(팀원·팀장·경영진)와 월간 롤업 틀</td><td>업무 성과·시간 절감 보장</td></tr>
+    <tr><td>액션아이템 → 주간보고 → 월간 롤업 자동 시트(엑셀·구글시트)</td><td>사내 보안 정책 판단(회사 규정 확인 필요)</td></tr>
+    <tr><td>실명·고객사·기밀을 바꿔 쓰는 점검 규칙</td><td>특정 회의록 앱·AI 서비스 설치·결제</td></tr>
+  </table>
+</div></section>
+
+<section id="price"><div class="wrap">
+  <h2>구성과 가격</h2>
+  <div class="price">
+    <div class="card"><h3>BASIC</h3><div class="won">12,000원</div>
+      <ul><li>전자책 PDF 17쪽</li><li>시작 체크리스트</li><li>복붙 프롬프트 25선(txt)</li></ul></div>
+    <div class="card main"><h3>PLUS<span class="badge">주력</span></h3><div class="won">19,000원</div>
+      <ul><li>BASIC 전체</li><li>자동 시트 xlsx 5탭(액션아이템·주간보고·회의목록·결정로그·월간롤업)</li><li>회의록·주간보고 양식, 팀 규칙 1장</li><li>시트 사용 가이드</li></ul></div>
+    <div class="card"><h3>PREMIUM</h3><div class="won">29,000원</div>
+      <ul><li>PLUS 전체</li><li>상황별 프롬프트 10선(산으로 간 회의, 기억이 다른 참석자, 나쁜 소식 보고 등)</li><li>자주 하는 실수 사전(10가지)</li><li>메일·폼 → 시트 자동 적재 설정 가이드</li></ul></div>
+  </div>
+  <a class="btn" href="mailto:woosang1785@gmail.com?subject=구매문의" data-pay="결제링크 발급 후 교체">구매하기</a>
+</div></section>
+
+<section><div class="wrap">
+  <div class="note">
+    <b>꼭 알아 두세요</b><br>
+    · 회사의 AI 사용 정책을 먼저 확인하세요. 외부 AI 사용이 제한되면 회사 규정을 따릅니다.<br>
+    · 실명·고객사·금액·미공개 정보는 바꿔 쓰는 방식입니다.<br>
+    · AI 결과는 공유 전에 원본 메모와 맞춰 보세요. 업무 성과나 시간 절감을 약속하지 않으며, 어떤 회사·회의록 앱·AI 서비스 회사와도 관련이 없습니다. 본문 예시는 모두 가상입니다.<br>
+    · 프롬프트·템플릿은 AI 도구로 초안을 만들고 작성자가 직접 검수했습니다.
+  </div>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <dl>
+    <dt>어떤 AI에서 쓰나요?</dt><dd>대화형 AI라면 복사해 붙여넣어 쓸 수 있습니다. 서비스별 이용 조건은 직접 확인하세요.</dd>
+    <dt>녹음 파일을 바로 넣을 수 있나요?</dt><dd>텍스트 기준입니다. 받아쓰기 결과를 T05 프롬프트로 다듬은 뒤 씁니다.</dd>
+    <dt>구글 시트에서도 되나요?</dt><dd>네. xlsx를 구글 드라이브에 올려 구글 시트로 열면 수식이 그대로 동작합니다.</dd>
+    <dt>파일은 어떻게 받나요?</dt><dd>결제 후 등급별 zip 파일을 받습니다. 개인 사용 목적이며 재판매·무단 배포는 금지됩니다.</dd>
+  </dl>
+</div></section>
+
+<footer><div class="wrap">
+  <p>회의록·주간보고 AI 자동화 키트 · 디지털 콘텐츠(전자책·템플릿)</p>
+  <p>상호: 아베크뉴 · 대표: 박우상 · 사업자등록번호: 535-12-02356 · 통신판매업신고: 제2023-충남당진-0247호<br>
+  주소: 충청남도 당진시 송악읍 중흥1길 50, 103동 1903호 · 고객문의: <a href="mailto:woosang1785@gmail.com">woosang1785@gmail.com</a></p>
+  <p>디지털 콘텐츠 특성상 파일 열람(다운로드) 후에는 청약철회가 제한될 수 있으며, 그 전에는 관련 법령에 따라 환불됩니다.</p>
+</div></footer>
+</body>
+</html>
